@@ -7,8 +7,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Hubble",
-            url: "https://github.com/miniclip/hubble-ios/releases/download/3.0.0/Hubble-3.0.0.xcframework.zip",
-            checksum: "4b60c84b3fac9df790205107e2ede3233abf0f2ab537495ecd6e8e07552c5979"
+            url: "https://github.com/miniclip/hubble-ios/releases/download/3.0.1/Hubble-3.0.1.xcframework.zip",
+            checksum: "72d2c67b83350046840c3c5dcf62e49c5b8a7390ec076e062f700b51bfbf7b47"
         )
     ]
 )
